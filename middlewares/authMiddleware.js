@@ -9,7 +9,8 @@ const authMiddleware = async (req, res, next) => {
             return res.status(401).json({ error: "Token não enviado" });
         }
 
-        const parts = authorization.split("");
+        const parts = authorization.split(" ");
+
 
         if (parts.length !== 2) {
             return res.status(401).json({ error: "Token mal formatado" });
