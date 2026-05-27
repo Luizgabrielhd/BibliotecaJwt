@@ -34,9 +34,9 @@ const LoanSchema = new mongoose.Schema(
     },
   },
   {
-    collection: "loans",
+    collection: "books",
     timestamps: true,
   }
 );
 
-export default mongoose.model("Loan", LoanSchema);
+export default mongoose.model("Book", LoanSchema);
