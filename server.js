@@ -8,8 +8,8 @@ import bookRoutes from "./routes/bookRoutes.js";
 import loanRoutes from "./routes/loanRoutes.js";
 import adminRoutes from "./routes/adminRoutes.js";
 
-// import notFound from "./middlewares/notFound.js";
-// import errorHandler from "./middlewares/errorHandler.js";
+import notFound from "./middlewares/notFound.js";
+import errorHandler from "./middlewares/errorHandler.js";
 
 dotenv.config();
 
