@@ -1,7 +1,7 @@
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 import User from "../models/User.js";
-import AppError from "../utils/AppError.js";
+
 
 const register = async (data) => {
     const { nome, email, password, telefone, role, ativo } = data;
